@@ -1,6 +1,6 @@
 # Udmurt Republic: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 24 versions, from 2026-01-01 (latest in force: 2026-11-30) · <http://publication.pravo.gov.ru/documents/block/region18>
+Законы 2026 · 25 versions, from 2026-01-01 (latest in force: 2026-12-09) · <http://publication.pravo.gov.ru/documents/block/region18>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -11,6 +11,7 @@
 | Закон № 102-РЗ | [102-rz.md](102-rz.md) | 1 | 2026-11-30 |
 | Закон № 103-РЗ | [103-rz.md](103-rz.md) | 1 | 2026-11-30 |
 | Закон № 104-РЗ | [104-rz.md](104-rz.md) | 1 | 2026-11-30 |
+| Закон № 105-РЗ | [105-rz.md](105-rz.md) | 1 | 2026-12-09 |
 | Закон № 11-РЗ | [11-rz.md](11-rz.md) | 1 | 2026-03-05 |
 | Закон № 12-РЗ | [12-rz.md](12-rz.md) | 1 | 2026-03-10 |
 | Закон № 13-РЗ | [13-rz.md](13-rz.md) | 1 | 2026-03-10 |
