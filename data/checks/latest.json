@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:24:37Z",
+ "generated": "2026-12-09T16:13:22Z",
  "latest": {
   "pravo-udmurtia|russia/udmurtia/acts": {
    "attempt": 1,
@@ -12,26 +12,32 @@
     "sampled": 2
    },
    "census": {
-    "checked": 1086,
+    "checked": 1087,
     "current": 1086,
     "gone": 0,
     "held": 1086,
     "newest_in_repo": "2026-11-30",
-    "pending": 0,
+    "pending": 1,
     "repo": 1086,
-    "source_in_scope": 1086
+    "source_in_scope": 1087
    },
-   "check_id": "ru-pravo-udmurtia-20261208T060815Z",
-   "commits": null,
+   "check_id": "ru-pravo-udmurtia-20261209T160007Z",
+   "commits": {
+    "count": 2,
+    "from": "40b049bbaab4adc3f7093d596e0c5529e96389c0",
+    "to": "bfc0d470b786a81e294b83257b8c6dd1bcffd3d8"
+   },
    "corpus": "russia/udmurtia/acts",
    "error": null,
-   "finished": "2026-12-08T06:08:47Z",
+   "finished": "2026-12-09T16:00:47Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region18: 1086 law-type documents listed (every page read); 1086 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": "publication.pravo.gov.ru, block region18: 1087 law-type documents listed (every page read); 1086 held here; 1 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "1800202612090017"
+    ],
     "changed": [],
     "removed": []
    },
@@ -39,16 +45,28 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "1800202612090017"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "1086 law-type documents in block region18; newest published 2026-11-30",
+   "snapshot": "1087 law-type documents in block region18; newest published 2026-12-09",
    "source": "pravo-udmurtia",
-   "started": "2026-12-08T06:08:15Z",
+   "started": "2026-12-09T16:00:07Z",
    "unexplained": 0,
    "update": {
-    "parts": []
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "zakony-2026"
+     ],
+     "new_acts": []
+    },
+    "parts": [
+     "95-watch-20261209-001.json"
+    ]
    },
    "verify": {
     "cycle_days": 1,
@@ -57,7 +75,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 13,
-    "versions_checked": 329,
+    "versions_checked": 330,
     "versions_differ": 0
    }
   }

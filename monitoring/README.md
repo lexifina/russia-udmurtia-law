@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Udmurt Republic only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-08 06:08 UTC, Udmurt Republic: Official Internet Portal of Legal Information (region18): 9 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-09 16:00 UTC, Udmurt Republic: Official Internet Portal of Legal Information (region18): 9 addresses read; 1 added, 0 changed, 0 removed; changes found; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Udmurt Republic: Official Internet Portal of Legal Information (region18)](http://publication.pravo.gov.ru/documents/block/region18) | `zakony-<year>/` | daily | 2026-12-08 06:08 UTC | no change | watched |
+| [Udmurt Republic: Official Internet Portal of Legal Information (region18)](http://publication.pravo.gov.ru/documents/block/region18) | `zakony-<year>/` | daily | 2026-12-09 16:00 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-09 16:00](checks/2026-12.md#ru-pravo-udmurtia-20261209t160007z) | pravo-udmurtia | 9 | 1 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-udmurtia-law/compare/40b049bbaab4...bfc0d470b786) |
 | [2026-12-08 06:08](checks/2026-12.md#ru-pravo-udmurtia-20261208t060815z) | pravo-udmurtia | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-07 06:08](checks/2026-12.md#ru-pravo-udmurtia-20261207t060824z) | pravo-udmurtia | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-06 06:12](checks/2026-12.md#ru-pravo-udmurtia-20261206t061220z) | pravo-udmurtia | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
