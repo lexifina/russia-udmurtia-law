@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-15T15:12:10Z",
+ "generated": "2026-12-16T15:12:28Z",
  "latest": {
   "pravo-udmurtia|russia/udmurtia/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-udmurtia-20261215T150614Z",
+   "check_id": "ru-pravo-udmurtia-20261216T150553Z",
    "commits": null,
    "corpus": "russia/udmurtia/acts",
    "error": "RuntimeError: russia-udmurtia-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-15T15:06:15Z",
+   "finished": "2026-12-16T15:05:55Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-udmurtia",
-   "started": "2026-12-15T15:06:14Z",
+   "started": "2026-12-16T15:05:53Z",
    "unexplained": 0,
    "verify": null
   }
