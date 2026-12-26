@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Udmurt Republic only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:06 UTC, Udmurt Republic: Official Internet Portal of Legal Information (region18): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:11 UTC, Udmurt Republic: Official Internet Portal of Legal Information (region18): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:11](checks/2026-12.md#ru-pravo-udmurtia-20261226t211109z) | pravo-udmurtia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:06](checks/2026-12.md#ru-pravo-udmurtia-20261223t080643z) | pravo-udmurtia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:12](checks/2026-12.md#ru-pravo-udmurtia-20261223t051230z) | pravo-udmurtia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:06](checks/2026-12.md#ru-pravo-udmurtia-20261222t150631z) | pravo-udmurtia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:06](checks/2026-12.md#ru-pravo-udmurtia-20261222t140646z) | pravo-udmurtia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:06](checks/2026-12.md#ru-pravo-udmurtia-20261222t130617z) | pravo-udmurtia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +123,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-29 06:06](checks/2026-11.md#ru-pravo-udmurtia-20261129t060621z) | pravo-udmurtia | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-28 06:12](checks/2026-11.md#ru-pravo-udmurtia-20261128t061216z) | pravo-udmurtia | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-27 05:59](checks/2026-11.md#ru-pravo-udmurtia-20261127t055955z) | pravo-udmurtia | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-26 06:06](checks/2026-11.md#ru-pravo-udmurtia-20261126t060633z) | pravo-udmurtia | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-25 06:46](checks/2026-11.md#ru-pravo-udmurtia-20261125t064646z) | pravo-udmurtia | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-24 14:59](checks/2026-11.md#ru-pravo-udmurtia-20261124t145944z) | pravo-udmurtia | 9 | 3 | 0 | 0 | 0 (0) | changes found | [3](https://github.com/lexifina/russia-udmurtia-law/compare/f9910a4b5967...d39dcc807a56) |
 
 ## Check it yourself
 
